@@ -1,0 +1,12 @@
+{
+  "name": "yargs-1934-minimal-repro",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "yargs": "^18.2.1"
+  },
+  "bin": "index.js"
+}
